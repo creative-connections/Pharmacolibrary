@@ -1,0 +1,4 @@
+within Pharmacolibrary.NonDrugs.T_toxic_hazardous;
+package D_1Methyl6Phenyl1hImidazo45Bpyridin2Amine
+  extends Modelica.Icons.Package;
+end D_1Methyl6Phenyl1hImidazo45Bpyridin2Amine;
