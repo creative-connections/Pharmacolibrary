@@ -1,0 +1,4 @@
+within Pharmacolibrary.Drugs.P_AntiparasiticProductsInsecticidesAndRepellents.P01B_Antimalarials;
+package P01BE03_Artesunate
+  extends Icons.PackageDrugs;
+end P01BE03_Artesunate;

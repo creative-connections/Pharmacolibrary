@@ -1,5 +1,8 @@
 L04AA24_Abatacept
+L04AA39_Emapalumab
+L04AA40_Cladribine
 L04AB02_Infliximab
+L04AB04_Adalimumab
 L04AB05_CertolizumabPegol
 L04AB06_Golimumab
 L04AC02_Basiliximab
@@ -8,12 +11,14 @@ L04AC14_Sarilumab
 L04AC15_Sirukumab
 L04AC16_Guselkumab
 L04AC18_Risankizumab
+L04AD01_Ciclosporin
 L04AD02_Tacrolimus
 L04AD03_Voclosporin
 L04AE02_Ozanimod
 L04AE03_Siponimod
 L04AF01_Tofacitinib
 L04AF08_Ritlecitinib
+L04AG03_Natalizumab
 L04AG06_Alemtuzumab
 L04AG10_Inebilizumab
 L04AG16_Rozanolixizumab
@@ -24,4 +29,6 @@ L04AJ03_Pegcetacoplan
 L04AJ09_Danicopan
 L04AX01_Azathioprine
 L04AX02_Thalidomide
+L04AX03_Methotrexate
+L04AX04_Lenalidomide
 L04AX06_Pomalidomide
