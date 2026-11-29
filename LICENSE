@@ -1,9 +1,13 @@
-All files in this directory (Pharmacolibrary) and in all subdirectories are licensed under the BSD 3-Clause License
+All files in this directory (Pharmacolibrary) and in all subdirectories are licensed under the BSD 3-Clause License.
 
-Copyright
+Copyright (c) 2025–2026
+VITO NV (Flemish Institute for Technological Research);
+Charles University, First Faculty of Medicine
 
-© 2025, Tomas Kulhanek, Ph.D.
-
+Authors:
+  Tomáš Kulhánek (VITO; Charles University, First Faculty of Medicine)
+  Filip Ježek, Jiří Kofránek, Marek Mateják (Charles University, First Faculty of Medicine)
+  Stef Rommes, Simon Denil, Burakcan Izmirli, Gökhan Ertaylan (VITO)
 
 
 The BSD 3-Clause License

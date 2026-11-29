@@ -8,7 +8,9 @@ model IndirectTurnoverSweep
 equation
   stimulation = 1 + Emax*frac;
   response = E0/stimulation;
-  inhibition_pct = 100*(E0 - response)/E0;
+  // guarded: E0 = 0 made this 0/0 at t = 0 and the run stopped there (a response that is a
+  // multiple of a zero baseline is 0 everywhere; the engineer now binds E0 = 1 when none is given)
+  inhibition_pct = if abs(E0) > 0 then 100*(E0 - response)/E0 else 0;
   annotation(
     experiment(StartTime = 0, StopTime = 1000, Tolerance = 1e-06, Interval = 1),
     Documentation(info = "<html><body><h4>IndirectTurnoverSweep</h4>

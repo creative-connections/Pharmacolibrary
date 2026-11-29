@@ -74,7 +74,7 @@ model PK_3M_3C "Pro-drug with up to two metabolites: parent (hepatic + central +
   parameter Integer adminCount = 1 "number of doses (-1 = unlimited)";
   parameter Modelica.Units.SI.Time adminPeriod(displayUnit = "h") = 8*3600 "period of administration";
   parameter Modelica.Units.SI.Time adminDuration = 1 "oral administration duration (a 1 s bolus into the gut, as in PeriodicDose_Enteral)";
-  parameter Modelica.Units.SI.Time infusionDuration(displayUnit = "min") = adminDuration "IV infusion duration (default: adminDuration, i.e. a bolus)";
+  parameter Modelica.Units.SI.Time infusionDuration(displayUnit = "min") = 1 "IV infusion duration (default 1 s, i.e. a bolus). A literal, not a binding to adminDuration: a bound parameter becomes an FMI calculatedParameter, and an FMU then ignores the infusionDuration a model sets";
   parameter Modelica.Units.SI.Time adminTime = 60 "first administration time (s); 60 as in PK_1C, not 0 — a co-simulation FMU starting a dose pulse at t = 0 doses one communication step too long";
   parameter Modelica.Units.SI.MassFraction F = 1 "bioavailability (0-1)";
   parameter Pharmacolibrary.Types.TransferRate ka(displayUnit = "1/h") = 0.016666666666666666 "first order absorption rate";
