@@ -1,6 +1,6 @@
 within Pharmacolibrary.DevModels.Paracetamol;
 model ParacetamolComponents
-  Pharmacokinetic.Systems.WholeBody wholeBody(ro(displayUnit = "kg/m3"), kTBlu = 0.8, kTBad = 0.2, kTBbo = 0.25, kTBbr = 0.7, kTBhe = 0.9, kTBmu = 0.85, kTBsk = 0.7, kTBgu = 0.9, kTBli = 1.35, kTBsp = 0.9, kTBki = 1.35, kTBte = 0.7, kTBre = 0.8, kgit = 2.776666666666667e-4) annotation(
+  Pharmacolibrary.DevModels.Systems.WholeBody wholeBody(ro(displayUnit = "kg/m3"), kTBlu = 0.8, kTBad = 0.2, kTBbo = 0.25, kTBbr = 0.7, kTBhe = 0.9, kTBmu = 0.85, kTBsk = 0.7, kTBgu = 0.9, kTBli = 1.35, kTBsp = 0.9, kTBki = 1.35, kTBte = 0.7, kTBre = 0.8, kgit = 2.776666666666667e-4) annotation(
     Placement(transformation(origin = {-8, -28}, extent = {{-48, -48}, {48, 48}})));
   Sources.PeriodicDose periodicDose(firstAdminTime(displayUnit = "s") = 60, adminPeriod = 28800, adminMass = 0.001, doseCount = 1, adminDuration(displayUnit = "s") = 60) annotation(
     Placement(transformation(origin = {59, 41}, extent = {{-21, -21}, {21, 21}})));

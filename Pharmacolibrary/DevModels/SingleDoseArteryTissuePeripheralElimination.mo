@@ -3,13 +3,13 @@ model SingleDoseArteryTissuePeripheralElimination
   extends Modelica.Icons.Example;
   Pharmacokinetic.TissueCompartment tissue(V = 0.001) annotation(
     Placement(transformation(origin = {-18, 38}, extent = {{-10, -10}, {10, 10}})));
-  Pharmacokinetic.PeripheralTissueCompartment peripheral(CL = 3.333333333333333e-7, V = 0.001, kTB = 0.5) annotation(
+  Pharmacokinetic.PeripheralTissueCompartment peripheral(CL = 3.333333333333333e-7, V = 0.001) annotation(
     Placement(transformation(origin = {-62, 48}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.FixedFlow fixedFlow(Q = 2.666666666666666e-7) annotation(
     Placement(transformation(origin = {16, 38}, extent = {{-10, -10}, {10, 10}}, rotation = 180)));
   Pharmacokinetic.SystemicCompartment arteries(V = 0.001) annotation(
     Placement(transformation(origin = {48, 38}, extent = {{-10, -10}, {10, 10}})));
-  Sources.SingleDose singleDose(adminMass = 1e-4, duration(displayUnit = "s") = 60, adminTime = 3600) annotation(
+  Sources.SingleDose singleDose(adminMass = 1e-4, adminDuration(displayUnit = "s") = 60, firstAdminTime = 3600) annotation(
     Placement(transformation(origin = {48, 70}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.FlowGround flowGround annotation(
     Placement(transformation(origin = {-18, 20}, extent = {{-10, -10}, {10, 10}})));

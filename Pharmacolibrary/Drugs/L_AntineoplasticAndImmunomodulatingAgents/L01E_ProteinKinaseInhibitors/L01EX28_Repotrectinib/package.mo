@@ -1,0 +1,4 @@
+within Pharmacolibrary.Drugs.L_AntineoplasticAndImmunomodulatingAgents.L01E_ProteinKinaseInhibitors;
+package L01EX28_Repotrectinib
+  extends Icons.PackageDrugs;
+end L01EX28_Repotrectinib;

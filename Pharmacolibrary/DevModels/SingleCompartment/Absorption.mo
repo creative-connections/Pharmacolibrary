@@ -16,7 +16,7 @@ model Absorption
   Pharmacokinetic.NoPerfusedTissueCompartment drugAdministered(V(displayUnit = "m3") = 1)  annotation(
     Placement(transformation(origin = {40, -62}, extent = {{-10, -10}, {10, 10}})));
 equation
-  absorptionFlow = -F*dose.cport.massFlowRate;
+  absorptionFlow = -F*dose.cport.qm;
   //oralDose.conc = 1;
   //oralDose.freeBloodConc = 1;
   connect(pharmaBus.absorptionFlow, absorptionFlow);

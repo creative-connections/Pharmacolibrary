@@ -10,7 +10,7 @@ model LungInhalation
     Placement(transformation(origin = {-8, -36}, extent = {{10, -10}, {-10, 10}})));
   RespiratoryCompartment lungLobe4 annotation(
     Placement(transformation(origin = {-8, -56}, extent = {{10, -10}, {-10, 10}})));
-  Pharmacolibrary.Sources.SingleDose singleInhalation(adminMass = 1e-4, duration(displayUnit = "s") = 5) annotation(
+  Pharmacolibrary.Sources.SingleDose singleInhalation(adminMass = 1e-4, adminDuration(displayUnit = "s") = 5) annotation(
     Placement(transformation(origin = {-30, 22}, extent = {{-10, -10}, {10, 10}})));
 equation
   connect(singleInhalation.cport, lungLobe.cport) annotation(

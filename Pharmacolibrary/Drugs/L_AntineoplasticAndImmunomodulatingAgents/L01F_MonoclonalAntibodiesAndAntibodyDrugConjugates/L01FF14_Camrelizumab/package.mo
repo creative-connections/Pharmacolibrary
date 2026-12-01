@@ -1,0 +1,4 @@
+within Pharmacolibrary.Drugs.L_AntineoplasticAndImmunomodulatingAgents.L01F_MonoclonalAntibodiesAndAntibodyDrugConjugates;
+package L01FF14_Camrelizumab
+  extends Icons.PackageDrugs;
+end L01FF14_Camrelizumab;

@@ -1,0 +1,30 @@
+within Pharmacolibrary.Drugs.N_NervousSystem.N05A_Antipsychotics.N05AX08_Risperidone;
+model Risperidone_Kozielska2012_reference
+  extends Pharmacolibrary.Pharmacokinetic.Models.PK_3M_3C(
+    Vd1 = 0.08960000000000001,
+    Vd2 = 0.08960000000000001,
+    Vd3 = 0.011760000000000001,
+    q12 = 2.4999999999999998e-05,
+    q21 = 2.4999999999999998e-05,
+    q23 = 1.7325e-06,
+    q32 = 1.7325e-06,
+    q1_m11 = 1.4719444444444444e-05,
+    CL1 = 0.0,
+    Vd1m1 = 0.0847,
+    CLm1 = 2.0222222222222222e-05,
+    Vd2m1 = 0.019670000000000003,
+    qm11_m12 = 4.763888888888889e-06,
+    qm12_m11 = 4.763888888888889e-06,
+    MW = Pharmacolibrary.Drugs.Substances.Risperidone.M,
+    MW_m1 = Pharmacolibrary.Drugs.Substances.Risperidone.Paliperidone.M,
+    F = 1.0,
+    ka = 0.0008055555555555556,
+    Tlag = 612.0,
+    adminDuration = 600,
+    adminCount = 1,
+    adminMass = 7e-07
+  );
+
+  annotation (Documentation(info = "<html><body><div style=\"border:2px solid #d97706;background:#fff7ed;color:#7c2d12;padding:6px 10px;margin-bottom:8px\"><p><b>Needs review.</b> This model was generated from the paper but the reviewer could not confirm it, so its parameters may be wrong. Check them against the source paper before use. Reason:</p><ul><li>unreported model parameter default(s): q12/q21 (hepatic flow, 90 L/h)</li><li>a second reader of the paper disputed the extracted parameters or the reviewer's verdict</li></ul></div><table><tr><td>name:</td><td>risperidone</td></tr><tr><td>ATC code:</td><td>N05AX08</td></tr><tr><td>model:</td><td>parent and metabolites, formed in a hepatic first-pass compartment <small>(PK_3M_3C)</small></td></tr><tr><td>source:</td><td>Kozielska M et al. 2012</td></tr><tr><td>population:</td><td>rats</td></tr><tr><td>measured compound:</td><td>risperidone</td></tr><tr><td>review:</td><td>Needs review (needs review)</td></tr><tr><td>record page:</td><td><a href=\"https://pharmacolibrary.github.io/#/drugs/drug_risperidone/Risperidone_Kozielska2012_reference\">pharmacolibrary-docs</a></td></tr></table><h4>Parameters as reported in the paper</h4><table border=1 cellspacing=0 cellpadding=2><tr><th>parameter</th><th>value</th><th>unit</th><th>meaning</th></tr><tr><td>FIP-RIS</td><td>0.413</td><td></td><td><small>Fab</small></td></tr><tr><td>FrFPM</td><td>0.271</td><td></td><td><small>Frel</small></td></tr><tr><td>KaSC-RIS (1/h)</td><td>2.90</td><td>1/h</td><td><small>kabs</small></td></tr><tr><td>KaSC-PALI (1/h) <small>(paliperidone)</small></td><td>1.31</td><td>1/h</td><td><small>kabs</small></td></tr><tr><td>DRSC-RIS (h)</td><td>0.170</td><td>h</td><td><small>tlag</small></td></tr><tr><td>DRSC-PALI (h) <small>(paliperidone)</small></td><td>0.167</td><td>h</td><td><small>tlag</small></td></tr><tr><td>Vc-RIS (L/kg)</td><td>1.28</td><td>L/kg</td><td><small>V1</small></td></tr><tr><td>CLRIS (L/h/kg)</td><td>1.62</td><td>L/h/kg</td><td><small>CLnorm</small></td></tr><tr><td>CLmet (L/h/kg) <small>(paliperidone)</small></td><td>0.757</td><td>L/h/kg</td><td><small>CLfm</small></td></tr><tr><td>Vp-RIS (L/kg)</td><td>0.168</td><td>L/kg</td><td><small>V2</small></td></tr><tr><td>QRIS (L/h/kg)</td><td>0.0891</td><td>L/h/kg</td><td><small>Q</small></td></tr><tr><td>Vc-PALI (L/kg) <small>(paliperidone)</small></td><td>1.21</td><td>L/kg</td><td><small>V1</small></td></tr><tr><td>CLPALI (L/h/kg) <small>(paliperidone)</small></td><td>1.04</td><td>L/h/kg</td><td><small>CL</small></td></tr><tr><td>Vp-PALI (L/kg) <small>(paliperidone)</small></td><td>0.281</td><td>L/kg</td><td><small>V2</small></td></tr><tr><td>QPALI (L/h/kg) <small>(paliperidone)</small></td><td>0.245</td><td>L/h/kg</td><td><small>Q</small></td></tr></table><h4>About risperidone</h4><p>Risperidone is an atypical antipsychotic used to treat conditions such as schizophrenia, bipolar disorder, and autism spectrum disorder. It is taken by mouth, which is well-absorbed, or by subcutaneous and intramuscular injection for long-acting treatment. It is widely used, is listed as an essential medicine, and is authorised in the European Union.</p><p><small>Summary written by qwen3.8-27b from <a href=\"https://www.wikidata.org/wiki/Q412443\">Wikidata Q412443</a>, <a href=\"https://en.wikipedia.org/wiki/Risperidone?oldid=1386085543\">Wikipedia</a> (CC BY-SA 4.0), DrugBank's routes and dosage forms, the WHO ATC classification and the EMA medicines list; not checked by a person.</small></p><p>Identity, molar mass and metabolites: <a href=\"modelica://Pharmacolibrary.Drugs.Substances.Risperidone\">Risperidone</a>.</p><h4>References</h4><ol><li><p>Kozielska M et al. (2012). Pharmacokinetic-pharmacodynamic modeling of the D₂ and 5-HT (2A) receptor occupancy of risperidone and paliperidone in rats. <i>Pharmaceutical research 29(7):1932–1948</i>. DOI:<a href=\"https://doi.org/10.1007/s11095-012-0722-8\">10.1007/s11095-012-0722-8</a> PUBMED:<a href=\"https://pubmed.ncbi.nlm.nih.gov/22437487\">22437487</a></p></li></ol></body></html>", revisions = "<html><body><ul><li>12/2026 generated by pharmacolibrary-dev export.pharmacolibrary_models from Kozielska_2012: parameters extracted from the paper by the pharmacolibrary-dev pipeline, model built by its engineer, reviewed: needs review</li></ul></body></html>"),
+    experiment(StartTime = 0, StopTime = 86400, Tolerance = 1e-9, Interval = 1));
+end Risperidone_Kozielska2012_reference;

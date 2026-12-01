@@ -1,0 +1,4 @@
+within Pharmacolibrary.Drugs.Z_Unclassified.Z00_NoAtcCode;
+package GlycopyrroniumBromideAndPsycholeptics
+  extends Icons.PackageDrugs;
+end GlycopyrroniumBromideAndPsycholeptics;

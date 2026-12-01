@@ -3,9 +3,9 @@ package Pharmacolibrary "Modelica library for Pharmacokinetics, Pharmacodynamics
 
   annotation(  
 preferredView="info",
-version="26.11",
-versionDate="2026-11-11",
-dateModified = "2026-11-11 12:00:00Z",
+version="26.11.1",
+versionDate="2026-12-01",
+dateModified = "2026-12-01 12:00:00Z",
     conversion(from(version = {"25.09"}, script = "modelica://Pharmacolibrary/Resources/Scripts/Conversion/ConvertFromPharmacolibrary_25.09.mos")),
     uses(Modelica(version = "4.0.0")),
     Documentation(info = "<html><head></head><body>See User's Guide and Examples.

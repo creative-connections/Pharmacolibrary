@@ -3,7 +3,7 @@ model SingleDoseArteryTissuePeripheral
   extends Modelica.Icons.Example;
   Pharmacokinetic.TissueCompartment tissue(V = 0.001) annotation(
     Placement(transformation(origin = {-18, 38}, extent = {{-10, -10}, {10, 10}})));
-  Pharmacokinetic.PeripheralTissueCompartment peripheral(CL = 3.333333333333333e-7, V = 0.001, kTB = 0.5) annotation(
+  Pharmacokinetic.PeripheralTissueCompartment peripheral(CL = 3.333333333333333e-7, V = 0.001) annotation(
     Placement(transformation(origin = {-62, 38}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.FixedFlow fixedFlow(Q = 2.666666666666666e-7) annotation(
     Placement(transformation(origin = {16, 38}, extent = {{-10, -10}, {10, 10}}, rotation = 180)));

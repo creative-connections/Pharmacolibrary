@@ -4,7 +4,7 @@ model SingleDoseIAFloxuridine
   extends Modelica.Icons.Example;
   Pharmacokinetic.FixedFlow fixedFlow1(Q = 1.7833333333333334e-5) annotation(
     Placement(transformation(origin = {-28, 8}, extent = {{-10, -10}, {10, 10}})));
-  Sources.SingleDose singleDose(adminMass = 0.12e-6*70, duration = 43200) annotation(
+  Sources.SingleDose singleDose(adminMass = 0.12e-6*70, adminDuration = 43200) annotation(
     Placement(transformation(origin = {4, 64}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.SystemicCompartment artery(V = 0.001) annotation(
     Placement(transformation(origin = {4, 34}, extent = {{-10, -10}, {10, 10}})));

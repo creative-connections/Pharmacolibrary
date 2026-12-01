@@ -1,4 +1,0 @@
-within Pharmacolibrary.Drugs.B_BloodAndBloodFormingOrgans.B03X_OtherAntianemicPreparations;
-package B03XA04_Peginesatide
-  extends Icons.PackageDrugs;
-end B03XA04_Peginesatide;

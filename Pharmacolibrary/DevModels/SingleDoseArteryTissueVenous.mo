@@ -4,7 +4,7 @@ model SingleDoseArteryTissueVenous
   extends Modelica.Icons.Example;
   Pharmacokinetic.FixedFlow fixedFlow1(Q(displayUnit = "l/h") = 8.333333333333332e-5) annotation(
     Placement(transformation(origin = {-24, 8}, extent = {{-10, -10}, {10, 10}})));
-  Sources.SingleDose singleDose(adminMass = 0.0001, duration(displayUnit = "s") = 1) annotation(
+  Sources.SingleDose singleDose(adminMass = 0.0001, adminDuration(displayUnit = "s") = 1) annotation(
     Placement(transformation(origin = {10, 58}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.SystemicCompartment artery(V = 0.001) annotation(
     Placement(transformation(origin = {4, 34}, extent = {{-10, -10}, {10, 10}})));

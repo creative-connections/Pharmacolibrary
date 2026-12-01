@@ -1,4 +1,0 @@
-within Pharmacolibrary.Drugs.A_AlimentaryTractAndMetabolism;
-package A08A_AntiobesityPreparationsExclDietProducts
-  extends Icons.PackageDrugs;
-end A08A_AntiobesityPreparationsExclDietProducts;

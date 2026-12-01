@@ -1,4 +1,0 @@
-within Pharmacolibrary.Drugs.N_NervousSystem.N02B_OtherAnalgesicsAndAntipyretics;
-package N02BA03_CholineSalicylate
-  extends Icons.PackageDrugs;
-end N02BA03_CholineSalicylate;

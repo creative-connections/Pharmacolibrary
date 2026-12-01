@@ -1,0 +1,4 @@
+within Pharmacolibrary.Drugs.H_SystemicHormonalPreparationsExclSexHormonesAndInsulins.H02A_CorticosteroidsForSystemicUsePlain;
+package H02AB01_Betamethasone
+  extends Icons.PackageDrugs;
+end H02AB01_Betamethasone;

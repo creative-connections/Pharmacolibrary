@@ -1,4 +1,0 @@
-within Pharmacolibrary.Drugs.L_AntineoplasticAndImmunomodulatingAgents.L04A_Immunosuppressants;
-package L04AE02_Ozanimod
-  extends Icons.PackageDrugs;
-end L04AE02_Ozanimod;

@@ -1,4 +1,0 @@
-within Pharmacolibrary.Drugs.L_AntineoplasticAndImmunomodulatingAgents.L01E_ProteinKinaseInhibitors;
-package L01EB08_Icotinib
-  extends Icons.PackageDrugs;
-end L01EB08_Icotinib;

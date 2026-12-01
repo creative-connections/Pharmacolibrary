@@ -1,4 +1,8 @@
+N05AA02_Levomepromazine
+N05AA03_Promazine
+N05AA04_Acepromazine
 N05AD01_Haloperidol
+N05AD08_Droperidol
 N05AE04_Ziprasidone
 N05AH02_Clozapine
 N05AH03_Olanzapine
@@ -7,4 +11,7 @@ N05AL01_Sulpiride
 N05AL05_Amisulpride
 N05AN01_Lithium
 N05AX08_Risperidone
+N05AX12_Aripiprazole
+N05AX13_Paliperidone
+N05AX15_Cariprazine
 N05AX16_Brexpiprazole

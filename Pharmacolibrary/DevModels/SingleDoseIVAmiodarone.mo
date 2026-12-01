@@ -10,7 +10,7 @@ model SingleDoseIVAmiodarone
     Placement(visible = true, transformation(origin = {-66, 34}, extent = {{-10, -10}, {10, 10}}, rotation = 0)));
   Pharmacokinetic.FixedFlow fixedFlow(Q = 8.333333333333332e-5) annotation(
     Placement(transformation(origin = {-30, 0}, extent = {{-10, -10}, {10, 10}})));
-  Sources.SingleDose singleDose(adminMass = 4e-4, duration = 1800, adminTime = 7200) annotation(
+  Sources.SingleDose singleDose(adminMass = 4e-4, adminDuration = 1800, firstAdminTime = 7200) annotation(
     Placement(transformation(origin = {-66, 64}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.FlowGround fground annotation(
     Placement(visible = true, transformation(origin = {-66, 12}, extent = {{-10, -10}, {10, 10}}, rotation = 0)));

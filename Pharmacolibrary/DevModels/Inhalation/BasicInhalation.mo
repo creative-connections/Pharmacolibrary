@@ -46,7 +46,7 @@ model BasicInhalation
   Interfaces.FlowPort_b systemic_out annotation (Placement(transformation(
           origin={-42,100}, extent={{-10,-10},{10,10}}), iconTransformation(
           origin={-40,100}, extent={{-10,-10},{10,10}})));
-  Pharmacolibrary.Sources.SingleDose singleInhalation(adminMass = 1e-4, duration(displayUnit = "s") = 5) annotation(
+  Pharmacolibrary.Sources.SingleDose singleInhalation(adminMass = 1e-4, adminDuration(displayUnit = "s") = 5) annotation(
     Placement(transformation(origin = {74, 84}, extent = {{-10, -10}, {10, 10}})));
 equation
   connect(mouthThroat.cport, tracheoBronchial.cport) annotation(

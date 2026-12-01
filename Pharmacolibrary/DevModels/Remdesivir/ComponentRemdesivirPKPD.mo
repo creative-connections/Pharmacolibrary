@@ -2,7 +2,7 @@ within Pharmacolibrary.DevModels.Remdesivir;
 model ComponentRemdesivirPKPD "Simplified model of PK of remdesivir"
   Sources.PeriodicDose periodicDose(firstAdminTime = 86400, adminPeriod = 86400, adminMass = 1e-4, doseCount = 10, adminDuration = 3600) annotation(
     Placement(transformation(origin = {-78, 80}, extent = {{-10, -10}, {10, 10}})));
-  Sources.SingleDose firstDose(adminTime = 3600, adminMass = 2e-4, duration = 3600) annotation(
+  Sources.SingleDose firstDose(firstAdminTime = 3600, adminMass = 2e-4, adminDuration = 3600) annotation(
     Placement(transformation(origin = {-32, 80}, extent = {{-10, -10}, {10, 10}})));
   Pharmacokinetic.UnidirectionalTransport ph1(k = 0.016666666666666666) annotation(
     Placement(transformation(origin = {56, -48}, extent = {{-10, -10}, {10, 10}}, rotation = 180)));

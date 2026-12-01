@@ -12,7 +12,7 @@ model WholeBodyAdministering
     Placement(transformation(origin = {41, -27}, extent = {{-21, -21}, {21, 21}})));
   Sources.PeriodicDose inhalationDose(adminDuration = 60, adminPeriod = 28800, doseCount = 15, firstAdminTime = 28800, adminMass = 0) annotation(
     Placement(transformation(origin = {-75, 71}, extent = {{-21, -21}, {21, 21}})));
-  Sources.SingleDose firstIVDose(adminMass = 0, duration = 60) annotation(
+  Sources.SingleDose firstIVDose(adminMass = 0, adminDuration = 60) annotation(
     Placement(transformation(origin = {-82, -18}, extent = {{-16, -16}, {16, 16}})));
   Sources.SingleDose firstOralDose(adminMass = 0) annotation(
     Placement(transformation(origin = {44, 82}, extent = {{-16, -16}, {16, 16}})));

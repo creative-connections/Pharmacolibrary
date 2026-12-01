@@ -1,5 +1,5 @@
 L01FA01_Rituximab
-L01FC02_Isatuximab
+L01FD01_Trastuzumab
 L01FD02_Pertuzumab
 L01FD03_TrastuzumabEmtansine
 L01FE01_Cetuximab
@@ -7,13 +7,19 @@ L01FF01_Nivolumab
 L01FF03_Durvalumab
 L01FF04_Avelumab
 L01FF05_Atezolizumab
+L01FF06_Cemiplimab
 L01FF07_Dostarlimab
 L01FF09_Tislelizumab
+L01FF14_Camrelizumab
 L01FG01_Bevacizumab
 L01FG02_Ramucirumab
 L01FX04_Ipilimumab
 L01FX07_Blinatumomab
 L01FX10_Olaratumab
 L01FX15_BelantamabMafodotin
+L01FX17_SacituzumabGovitecan
 L01FX20_Tremelimumab
+L01FX24_Teclistamab
+L01FX27_Epcoritamab
 L01FX33_Tarlatamab
+L01FX39_Bemarituzumab
